@@ -1,0 +1,12 @@
+public class deci_to_binary {
+    public static void main(String[] args){
+        int num =13;
+        String binary = "";
+        while(num>0){
+            int rem = num%2;
+            binary = rem+binary;
+            num = num/2;
+        }
+    System.out.println(binary);
+    }
+}
